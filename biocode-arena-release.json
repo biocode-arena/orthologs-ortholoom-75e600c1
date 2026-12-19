@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "75e600c165c57dec2061285dfe5a733d081572ee68e6d3e1185a15b439cabc63",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.6.1",
+    "context": "none",
+    "development_id": "20261218T195618436911_orthologs_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "1adbd1e1d444e9f2dbb9a16e54f4ffe4e33319e86a11d7f45aab87ba4979fb77",
+    "mode": "agent",
+    "model": "gemini-helium-xhigh",
+    "prompt_sha256": "dad5442694755c2d7ea088f274fcba194a5092bdf2c0fcb48c3861fcb93d646e",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "OrthoLoom"
+}
